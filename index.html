@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merveil NOUMONVI | Portfolio</title>
+    
+    <!-- Tailwind CSS & AOS Animation -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <!-- FontAwesome pour les icônes professionnelles -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            background: #0f172a;
+            color: #f8fafc;
+            overflow-x: hidden;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6, #a855f7, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+        }
+
+        .gradient-bg:hover {
+            background: linear-gradient(135deg, #1d4ed8, #6d28d9);
+        }
+
+        .glass {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            border-color: rgba(124, 58, 237, 0.4);
+            box-shadow: 0 10px 30px -10px rgba(124, 58, 237, 0.3);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Ajustement Mobile pour éviter le masquage par la Navbar fixe */
+        section {
+            scroll-margin-top: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full top-0 z-50 glass backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-wider text-white">MERVEIL<span class="text-blue-500">.</span></a>
+            
+            <!-- Liens de navigation (Fluides et espacés sur PC/Mobile) -->
+            <div class="flex gap-5 md:gap-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="hover:text-blue-400 transition">À propos</a>
+                <a href="#skills" class="hover:text-purple-400 transition hidden sm:inline">Compétences</a>
+                <a href="#projects" class="hover:text-pink-400 transition">Projets</a>
+                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="min-h-screen flex items-center pt-20 md:pt-0">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center w-full">
+            
+            <!-- Texte d'introduction -->
+            <div data-aos="fade-right" class="text-center md:text-left order-2 md:order-1">
+                <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight">
+                    Je crée des contenus qui 
+                    <span class="gradient-text">captivent</span> <br class="hidden md:inline">et convertissent.
+                </h2>
+                
+                <p class="mt-6 text-gray-400 text-lg md:text-xl font-medium">
+                    Content Creator • Vidéaste Mobile • Community Manager
+                </p>
+                
+                <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 mt-8">
+                    <a href="#projects" class="gradient-bg px-8 py-3.5 rounded-full font-semibold text-center text-white transition shadow-lg shadow-blue-500/20">
+                        Mes réalisations
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1Lgvmq26EJbve2F16DH8NvlMH__slM5m6"
+   target="_blank"
+   class="gradient-bg px-8 py-3.5 rounded-full font-semibold text-center text-white transition shadow-lg hover:scale-105 duration-300">
+    Voir mes réalisations
+</a>
+                    <a href="#contact" class="border border-slate-700 hover:border-white px-8 py-3.5 rounded-full font-semibold text-center text-gray-300 hover:text-white transition bg-slate-900/40">
+                        Me contacter
+                    </a>
+                </div>
+            </div>
+
+            <!-- Image de Profil -->
+            <div data-aos="fade-left" class="flex justify-center order-1 md:order-2 mt-8 md:mt-0">
+                <div class="relative group">
+                    <div class="absolute -inset-1.5 gradient-bg rounded-full blur opacity-40 group-hover:opacity-75 transition duration-1000"></div>
+                    <img 
+                        src="IMG-20260607-WA0019.jpg" 
+                        alt="Merveil NOUMONVI" 
+                        onerror="this.src='photo.jpg';"
+                        class="relative w-64 h-64 sm:w-80 sm:h-80 object-cover rounded-full border-4 border-slate-900 shadow-2xl">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-slate-900/30">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8 text-center md:text-left">
+                <span class="text-blue-500 mr-2">/</span>À propos de moi
+            </h2>
+            
+            <div class="glass p-8 rounded-3xl card-hover">
+                <p class="text-gray-300 text-base md:text-lg leading-relaxed">
+                    Je suis <strong class="text-white">Merveil Jésu-Dégbé NOUMONVI</strong>, créateur de contenu, vidéaste mobile et community manager. Passionné et outillé pour le format court et l'impact visuel, j'accompagne activement les marques et entreprises dans leur croissance digitale grâce à des contenus stratégiques, dynamiques et performants.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                
+                <div class="glass p-6 rounded-2xl text-center card-hover">
+                    <div class="text-blue-500 mb-2"><i class="fab fa-tiktok text-3xl"></i></div>
+                    <h3 class="text-4xl font-black text-white">260K+</h3>
+                    <p class="text-gray-400 mt-1 text-sm tracking-wide uppercase">Vues TikTok</p>
+                </div>
+
+                <div class="glass p-6 rounded-2xl text-center card-hover">
+                    <div class="text-purple-500 mb-2"><i class="fas fa-user-plus text-3xl"></i></div>
+                    <h3 class="text-4xl font-black text-white">2635+</h3>
+                    <p class="text-gray-400 mt-1 text-sm tracking-wide uppercase">Abonnés Gagnés</p>
+                </div>
+
+                <div class="glass p-6 rounded-2xl text-center card-hover">
+                    <div class="text-pink-500 mb-2"><i class="fab fa-facebook text-3xl"></i></div>
+                    <h3 class="text-4xl font-black text-white">20K+</h3>
+                    <p class="text-gray-400 mt-1 text-sm tracking-wide uppercase">Vues Facebook</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPÉTENCES SECTION -->
+    <section id="skills" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center">Mes Compétences</h2>
+            
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                
+                <div class="glass p-6 rounded-2xl card-hover">
+                    <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center text-blue-400 mb-4 text-xl">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-white mb-2">Création de contenu</h3>
+                    <p class="text-gray-400 text-sm">Storytelling impactant, rédaction de scripts professionnels, stratégies marketing adaptées.</p>
+                </div>
+
+                <div class="glass p-6 rounded-2xl card-hover">
+                    <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center text-purple-400 mb-4 text-xl">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-white mb-2">Montage Vidéo</h3>
+                    <p class="text-gray-400 text-sm">Maîtrise complète de CapCut, Premiere Pro et techniques avancées de Mobile Filmmaking.</p>
+                </div>
+
+                <div class="glass p-6 rounded-2xl card-hover">
+                    <div class="w-12 h-12 bg-pink-500/10 rounded-xl flex items-center justify-center text-pink-400 mb-4 text-xl">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="font-bold text-lg text-white mb-2">Community Management</h3>
+                    <p class="text-gray-400 text-sm">Gestion, animation et modération de communautés actives sur Facebook, Instagram et TikTok.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETS SECTION -->
+    <section id="projects" class="py-20 bg-slate-900/30">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center md:text-left">Mes Réalisations</h2>
+            
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+                
+                <!-- Projet 1 -->
+                <div class="glass rounded-3xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-slate-800 to-blue-900 flex items-center justify-center text-4xl text-blue-400">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold uppercase tracking-wider text-blue-400">Campagne Virale</span>
+                        <h3 class="font-bold text-xl text-white mt-1">CHIGAN MEUBLES</h3>
+                        <p class="text-gray-400 text-sm mt-2">+260 000 vues générées sur TikTok.</p>
+                    </div>
+                </div>
+
+                <!-- Projet 2 -->
+                <div class="glass rounded-3xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-slate-800 to-purple-900 flex items-center justify-center text-4xl text-purple-400">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold uppercase tracking-wider text-purple-400">Production</span>
+                        <h3 class="font-bold text-xl text-white mt-1">Wesley's Live 5</h3>
+                        <p class="text-gray-400 text-sm mt-2">Réalisation complète d'un mini-documentaire captivant.</p>
+                    </div>
+                </div>
+
+                <!-- Projet 3 -->
+                <div class="glass rounded-3xl overflow-hidden card-hover">
+                    <div class="h-48 bg-gradient-to-br from-slate-800 to-pink-900 flex items-center justify-center text-4xl text-pink-400">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold uppercase tracking-wider text-pink-400">Événementiel</span>
+                        <h3 class="font-bold text-xl text-white mt-1">Festival Agbesiyanle</h3>
+                        <p class="text-gray-400 text-sm mt-2">Coordination globale et gestion stratégique des médias.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20">
+        <div class="max-w-2xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-center">Travaillons Ensemble</h2>
+            <p class="text-gray-400 text-center mb-8 text-sm md:text-base">Remplissez ce formulaire pour m'envoyer directement votre projet par WhatsApp !</p>
+            
+            <form id="whatsappForm" class="glass p-6 sm:p-8 rounded-3xl shadow-xl">
+                <div class="mb-4">
+                    <label class="block text-xs font-bold uppercase tracking-wide text-gray-400 mb-2">Nom Complet</label>
+                    <input type="text" id="clientName" required placeholder="Ex: Jean Dupont" class="w-full p-4 bg-slate-900/80 rounded-xl border border-slate-800 focus:border-blue-500 focus:outline-none text-white text-sm">
+                </div>
+
+                <div class="mb-4">
+                    <label class="block text-xs font-bold uppercase tracking-wide text-gray-400 mb-2">Votre Objectif / Projet</label>
+                    <input type="text" id="clientSubject" required placeholder="Ex: Vidéo publicitaire, Gestion TikTok..." class="w-full p-4 bg-slate-900/80 rounded-xl border border-slate-800 focus:border-blue-500 focus:outline-none text-white text-sm">
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-xs font-bold uppercase tracking-wide text-gray-400 mb-2">Votre Message</label>
+                    <textarea id="clientMessage" required placeholder="Décrivez succinctement vos besoins ici..." class="w-full p-4 bg-slate-900/80 rounded-xl border border-slate-800 focus:border-blue-500 focus:outline-none text-white h-36 text-sm resize-none"></textarea>
+                </div>
+
+                <button type="submit" class="w-full gradient-bg py-4 rounded-xl font-bold text-white transition tracking-wide flex items-center justify-center gap-2 shadow-lg shadow-purple-500/20">
+                    <i class="fab fa-whatsapp text-xl"></i> Envoyer sur WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-900 bg-slate-950/80 py-12 text-gray-400 text-sm">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            
+            <div class="text-center md:text-left">
+                <h3 class="text-white font-extrabold text-lg">MERVEIL NOUMONVI</h3>
+                <p class="text-xs mt-1 text-gray-500">&copy; 2026 • Tous droits réservés.</p>
+            </div>
+
+            <!-- Réseaux Sociaux Requis -->
+            <div class="flex gap-6 text-xl">
+                <a href="https://www.facebook.com/share/1JFRaRoA2A/?mibextid=wwXIfr" target="_blank" class="hover:text-blue-500 transition-colors" title="Facebook">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://wa.me/2290168079712" target="_blank" class="hover:text-green-500 transition-colors" title="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="mailto:merveilnoumonvi18@gmail.com" class="hover:text-red-400 transition-colors" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+
+            <div class="text-xs text-gray-500 text-center md:text-right">
+                Conçu pour mobile & PC
+            </div>
+        </div>
+    </footer>
+
+    <!-- LOGIQUE DE REDIRECTION WHATSAPP & ANIMATION -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        // Initialisation des animations au défilement
+        AOS.init({
+            duration: 900,
+            once: true
+        });
+
+        // Script de traitement de formulaire vers WhatsApp
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('clientName').value;
+            const subject = document.getElementById('clientSubject').value;
+            const msg = document.getElementById('clientMessage').value;
+            
+            // Construction du message structuré pour WhatsApp
+            const text = `Bonjour Merveil, je vous contacte depuis votre Portfolio.\n\n*Nom :* ${name}\n*Projet :* ${subject}\n*Message :* ${msg}`;
+            
+            // Encodage pour URL sécurisée
+            const encodedText = encodeURIComponent(text);
+            const whatsappUrl = `https://wa.me/2290168079712?text=${encodedText}`;
+            
+            // Redirection immédiate
+            window.open(whatsappUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
